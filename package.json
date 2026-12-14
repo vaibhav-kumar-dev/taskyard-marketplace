@@ -1,0 +1,22 @@
+{
+  "name": "taskyard",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Taskyard - local help and tool rental marketplace demo (Vue 3, Pinia, Vue Router)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^1.0.0",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "vite": "^6.4.6"
+  }
+}
